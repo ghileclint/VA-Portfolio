@@ -9,7 +9,6 @@ export default function Navbar() {
 
   return (
     <header className={styles.bar}>
-
       <div className={styles.inner}>
         <a href="#top" className={styles.logo} onClick={close}>
           {profile.name}
@@ -30,7 +29,9 @@ export default function Navbar() {
               {n.label}
             </a>
           ))}
-          <Button href="#contact" onClick={close}>Hire me</Button>
+          <a className={styles.callBtn} href="#contact" onClick={close}>
+            Hire me
+          </a>
         </nav>
       </div>
     </header>

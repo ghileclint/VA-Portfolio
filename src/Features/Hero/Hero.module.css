@@ -1,3 +1,23 @@
+.callBtn {
+  background-color: rgba(70, 70, 168, 0.781);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.callBtn:hover {
+  background: transparent;
+  border: 1px solid var(--muted);
+  color: #fff;
+}
 .grid {
   display: grid;
   grid-template-columns: 1.2fr 0.8fr;

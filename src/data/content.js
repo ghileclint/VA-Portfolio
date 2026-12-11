@@ -91,6 +91,6 @@ export const strengths = [
 
 export const contact = {
   email: "michaelclinton815@gmail.com",
-  linkedin: "linkedin.com/in/your-profile",
+  linkedin: "linkedin.com/in/clinton-michael",
   whatsapp: "+2348161683092",
 };

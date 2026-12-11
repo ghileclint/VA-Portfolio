@@ -6,6 +6,26 @@
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--line);
 }
+.callBtn {
+  background-color: rgba(70, 70, 168, 0.781);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.callBtn:hover {
+  background: transparent;
+  border: 1px solid var(--muted);
+  color: #fff;
+}
 .inner {
   position: relative;
   display: flex;
@@ -50,9 +70,9 @@
   cursor: pointer;
 }
 @media (max-width: 760px) {
-    .logo {
-        font-size: 14px;
-    }
+  .logo {
+    font-size: 14px;
+  }
   .burger {
     display: block;
   }

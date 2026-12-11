@@ -16,7 +16,7 @@ export default function Hero() {
           </h1>
           <p className={styles.text}>{profile.intro}</p>
           <div className={styles.cta}>
-            <Button href="#contact">Book a Call</Button>
+            <a className={styles.callBtn} href="#contact">Book a Call</a>
             <Button href="#work" variant="secondary">
               See my work
             </Button>
